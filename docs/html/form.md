@@ -66,6 +66,10 @@ http://www.htmlbook.ru/handler.php?nick=%C2%E0%ED%FF+%D8%E0%EF%EE%F7%EA%E8%ED&pa
 
 : Адрес программы или документа, который обрабатывает данные формы.
 
+[`autocapitalize`](#autocapitalize)
+
+: Управляет автоматической капитализацией текста в полях формы.
+
 [`autocomplete`](#autocomplete)
 
 : Включает автозаполнение полей формы.
@@ -85,6 +89,10 @@ http://www.htmlbook.ru/handler.php?nick=%C2%E0%ED%FF+%D8%E0%EF%EE%F7%EA%E8%ED&pa
 [`novalidate`](#novalidate)
 
 : Отменяет встроенную проверку данных формы на корректность ввода.
+
+[`rel`](#rel)
+
+: Задаёт отношения для адреса, указанного в `action`.
 
 [`target`](#target)
 
@@ -129,6 +137,28 @@ http://www.htmlbook.ru/handler.php?nick=%C2%E0%ED%FF+%D8%E0%EF%EE%F7%EA%E8%ED&pa
 **Значение по умолчанию**
 
 Нет.
+
+### autocapitalize
+
+Атрибут `autocapitalize` управляет автоматической капитализацией текста во всех полях формы. Значение можно переопределить у отдельного поля.
+
+**Значения**
+
+`off` или `none`
+
+: Автоматическая капитализация отключена.
+
+`on` или `sentences`
+
+: Капитализируется первая буква каждого предложения.
+
+`words`
+
+: Капитализируется первая буква каждого слова.
+
+`characters`
+
+: Все буквы переводятся в верхний регистр.
 
 ### autocomplete
 
@@ -251,6 +281,10 @@ http://www.htmlbook.ru/handler.php?nick=%C2%E0%ED%FF+%D8%E0%EF%EE%F7%EA%E8%ED&pa
 **Значение по умолчанию**
 
 По умолчанию этот атрибут выключен.
+
+### rel
+
+Атрибут `rel` задаёт отношения для адреса из `action`. Значение — список ключевых слов через пробел, например `nofollow`, `noopener`, `noreferrer`, `external`.
 
 ### target
 

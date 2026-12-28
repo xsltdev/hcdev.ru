@@ -15,6 +15,10 @@ status: deprecated
 
     Моноширинный шрифт также может быть получен для любого элемента путем применения соответствующего стиля CSS с использованием `monospace` в качестве значения для свойства [`font-family`](../css/font-family.md).
 
+## Атрибуты
+
+Для этого элемента доступны [универсальные атрибуты](uni-attr.md).
+
 ## Ссылки
 
 -   Тег [`<xmp>`](https://developer.mozilla.org/ru/docs/Web/HTML/Element/xmp) <sup><small>MDN (рус.)</small></sup>

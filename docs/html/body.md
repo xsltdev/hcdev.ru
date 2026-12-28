@@ -38,6 +38,8 @@ description: Тег body (от англ. body - тело) предназначе
 
 Для этого элемента доступны [универсальные атрибуты](uni-attr.md).
 
+Кроме того, `<body>` поддерживает атрибуты обработчиков событий окна, например `onafterprint`, `onbeforeprint`, `onbeforeunload`, `onhashchange`, `onload`, `onmessage`, `onoffline`, `ononline`, `onpagehide`, `onpageshow`, `onpopstate`, `onresize`, `onstorage` и `onunload`. Эти атрибуты слушают события объекта `window`, а не самого элемента.
+
 ## Спецификации
 
 - [WHATWG HTML Living Standard](https://html.spec.whatwg.org/multipage/semantics.html#the-body-element)
