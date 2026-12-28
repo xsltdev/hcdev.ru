@@ -30,6 +30,14 @@ description: Справочник свойств CSS с примерами ко�
 -   [@viewport](viewport.md)
 -   [@counter-style](counter-style.md)
 -   [@font-feature-values](font-feature-values.md)
+-   [@color-profile](color-profile.md)
+-   [@custom-media](custom-media.md)
+-   [@function](function-at-rule.md)
+-   [@layer](layer.md)
+-   [@position-try](position-try-at-rule.md)
+-   [@property](property.md)
+-   [@starting-style](starting-style.md)
+-   [@view-transition](view-transition-at-rule.md)
 
 </div>
 
@@ -57,9 +65,9 @@ description: Справочник свойств CSS с примерами ко�
 -   [:fullscreen](fullscreen.md)
 -   [:future](future.md)
 -   [:has()](has.md)
--   :host
--   :host()
--   :host-context()
+-   [:host](host.md)
+-   [:host()](host-function.md)
+-   [:host-context()](host-context.md)
 -   [:hover](hover.md)
 -   [:indeterminate](indeterminate.md)
 -   [:in-range](in-range.md)
@@ -70,7 +78,7 @@ description: Справочник свойств CSS с примерами ко�
 -   [:last-of-type](last-of-type.md)
 -   [:left](left-pseudo-class.md)
 -   [:link](link.md)
--   :local-link
+-   [:local-link](local-link.md)
 -   [:not()](not.md)
 -   [:nth-child()](nth-child.md)
 -   :nth-col()
@@ -87,15 +95,39 @@ description: Справочник свойств CSS с примерами ко�
 -   [:read-only](read-only.md)
 -   [:read-write](read-write.md)
 -   [:required](required.md)
--   :right
+-   [:right](right-pseudo-class.md)
 -   [:root](root.md)
 -   [:scope](scope.md)
 -   [:target](target.md)
 -   :target-within
--   :user-invalid
+-   [:user-invalid](user-invalid.md)
 -   [:valid](valid.md)
 -   [:visited](visited.md)
 -   [:where()](where.md)
+-   [:active-view-transition](active-view-transition.md)
+-   [:active-view-transition-type()](active-view-transition-type.md)
+-   [:buffering](buffering.md)
+-   [:has-slotted](has-slotted.md)
+-   [:heading](heading.md)
+-   [:heading()](heading-function.md)
+-   [:interest-source](interest-source.md)
+-   [:interest-target](interest-target.md)
+-   [:modal](modal.md)
+-   [:muted](muted.md)
+-   [:open](open.md)
+-   [:paused](paused.md)
+-   [:picture-in-picture](picture-in-picture.md)
+-   [:playing](playing.md)
+-   [:popover-open](popover-open.md)
+-   [:seeking](seeking.md)
+-   [:stalled](stalled.md)
+-   [:state()](state.md)
+-   [:target-after](target-after.md)
+-   [:target-before](target-before.md)
+-   [:target-current](target-current.md)
+-   [:user-valid](user-valid.md)
+-   [:volume-locked](volume-locked.md)
+-   [:xr-overlay](xr-overlay.md)
 
 </div>
 
@@ -106,16 +138,151 @@ description: Справочник свойств CSS с примерами ко�
 -   [::after](after.md)
 -   [::backdrop](backdrop.md)
 -   [::before](before.md)
--   `::cue`
+-   [::cue](cue.md)
 -   [::first-letter](first-letter.md)
 -   [::first-line](first-line.md)
--   `::grammar-error`
--   `::marker`
--   `::part()`
+-   [::grammar-error](grammar-error.md)
+-   [::marker](marker.md)
+-   [::part()](part.md)
 -   [::placeholder](placeholder.md)
 -   [::selection](selection.md)
--   `::slotted()`
--   `::spelling-error`
+-   [::slotted()](slotted.md)
+-   [::spelling-error](spelling-error.md)
+-   [::checkmark](checkmark.md)
+-   [::column](column.md)
+-   [::details-content](details-content.md)
+-   [::file-selector-button](file-selector-button.md)
+-   [::highlight()](highlight.md)
+-   [::picker()](picker.md)
+-   [::picker-icon](picker-icon.md)
+-   [::scroll-button()](scroll-button.md)
+-   [::scroll-marker](scroll-marker.md)
+-   [::scroll-marker-group](scroll-marker-group-pseudo-element.md)
+-   [::search-text](search-text.md)
+-   [::target-text](target-text.md)
+-   [::view-transition](view-transition.md)
+-   [::view-transition-group()](view-transition-group.md)
+-   [::view-transition-image-pair()](view-transition-image-pair.md)
+-   [::view-transition-new()](view-transition-new.md)
+-   [::view-transition-old()](view-transition-old.md)
+
+</div>
+
+## Функции
+
+<div class="col3" markdown="1">
+
+-   [abs()](abs.md)
+-   [acos()](acos.md)
+-   [alpha()](alpha.md)
+-   [anchor()](anchor.md)
+-   [anchor-size()](anchor-size.md)
+-   [asin()](asin.md)
+-   [atan()](atan.md)
+-   [atan2()](atan2.md)
+-   [attr()](attr.md)
+-   [blur()](blur.md)
+-   [brightness()](brightness.md)
+-   [calc()](calc.md)
+-   [calc-size()](calc-size.md)
+-   [circle()](circle.md)
+-   [clamp()](clamp.md)
+-   [color()](color-function.md)
+-   [color-mix()](color-mix.md)
+-   [conic-gradient()](conic-gradient.md)
+-   [contrast()](contrast.md)
+-   [contrast-color()](contrast-color.md)
+-   [cos()](cos.md)
+-   [counter()](counter.md)
+-   [counters()](counters.md)
+-   [cross-fade()](cross-fade.md)
+-   [cubic-bezier()](cubic-bezier.md)
+-   [device-cmyk()](device-cmyk.md)
+-   [drop-shadow()](drop-shadow.md)
+-   [dynamic-range-limit-mix()](dynamic-range-limit-mix.md)
+-   [element()](element.md)
+-   [ellipse()](ellipse.md)
+-   [env()](env.md)
+-   [exp()](exp.md)
+-   [fit-content()](fit-content.md)
+-   [grayscale()](grayscale.md)
+-   [hsl()](hsl.md)
+-   [hue-rotate()](hue-rotate.md)
+-   [hwb()](hwb.md)
+-   [hypot()](hypot.md)
+-   [if()](if.md)
+-   [image()](image.md)
+-   [image-set()](image-set.md)
+-   [inset()](inset-function.md)
+-   [invert()](invert.md)
+-   [lab()](lab.md)
+-   [lch()](lch.md)
+-   [light-dark()](light-dark.md)
+-   [linear()](linear.md)
+-   [linear-gradient()](linear-gradient.md)
+-   [log()](log.md)
+-   [matrix()](matrix.md)
+-   [matrix3d()](matrix3d.md)
+-   [max()](max.md)
+-   [min()](min.md)
+-   [minmax()](minmax.md)
+-   [mod()](mod.md)
+-   [oklab()](oklab.md)
+-   [oklch()](oklch.md)
+-   [opacity()](opacity-function.md)
+-   [paint()](paint.md)
+-   [param()](param.md)
+-   [path()](path.md)
+-   [perspective()](perspective-function.md)
+-   [polygon()](polygon.md)
+-   [pow()](pow.md)
+-   [progress()](progress.md)
+-   [radial-gradient()](radial-gradient.md)
+-   [random()](random.md)
+-   [random-item()](random-item.md)
+-   [ray()](ray.md)
+-   [rect()](rect.md)
+-   [rem()](rem.md)
+-   [repeat()](repeat.md)
+-   [repeating-conic-gradient()](repeating-conic-gradient.md)
+-   [repeating-linear-gradient()](repeating-linear-gradient.md)
+-   [repeating-radial-gradient()](repeating-radial-gradient.md)
+-   [rgb()](rgb.md)
+-   [rotate()](rotate-function.md)
+-   [rotate3d()](rotate3d.md)
+-   [rotateX()](rotatex.md)
+-   [rotateY()](rotatey.md)
+-   [rotateZ()](rotatez.md)
+-   [round()](round.md)
+-   [saturate()](saturate.md)
+-   [scale()](scale-function.md)
+-   [scale3d()](scale3d.md)
+-   [scaleX()](scalex.md)
+-   [scaleY()](scaley.md)
+-   [scaleZ()](scalez.md)
+-   [sepia()](sepia.md)
+-   [shape()](shape.md)
+-   [sibling-count()](sibling-count.md)
+-   [sibling-index()](sibling-index.md)
+-   [sign()](sign.md)
+-   [sin()](sin.md)
+-   [skew()](skew.md)
+-   [skewX()](skewx.md)
+-   [skewY()](skewy.md)
+-   [sqrt()](sqrt.md)
+-   [steps()](steps.md)
+-   [superellipse()](superellipse.md)
+-   [symbols()](symbols.md)
+-   [tan()](tan.md)
+-   [translate()](translate-function.md)
+-   [translate3d()](translate3d.md)
+-   [translateX()](translatex.md)
+-   [translateY()](translatey.md)
+-   [translateZ()](translatez.md)
+-   [type()](type.md)
+-   [url()](url.md)
+-   [var()](var.md)
+-   [xywh()](xywh.md)
 
 </div>
 
@@ -156,6 +323,7 @@ description: Справочник свойств CSS с примерами ко�
 -   [flex-shrink](flex-shrink.md)
 -   [flex-wrap](flex-wrap.md)
 -   [order](order.md)
+-   [flex-line-count](flex-line-count.md)
 
 </div>
 
@@ -191,6 +359,17 @@ description: Справочник свойств CSS с примерами ко�
 -   [right](right.md)
 -   [top](top.md)
 -   [z-index](z-index.md)
+-   [anchor-name](anchor-name.md)
+-   [anchor-scope](anchor-scope.md)
+-   [overlay](overlay.md)
+-   [position-anchor](position-anchor.md)
+-   [position-area](position-area.md)
+-   [position-try](position-try.md)
+-   [position-try-fallbacks](position-try-fallbacks.md)
+-   [position-try-order](position-try-order.md)
+-   [position-visibility](position-visibility.md)
+-   [reading-flow](reading-flow.md)
+-   [reading-order](reading-order.md)
 
 </div>
 
@@ -233,6 +412,7 @@ description: Справочник свойств CSS с примерами ко�
 -   [overflow](overflow.md)
 -   [overflow-x](overflow-x.md)
 -   [overflow-y](overflow-y.md)
+-   [overflow-clip-margin](overflow-clip-margin.md)
 -   [visibility](visibility.md)
 
 </div>
@@ -291,6 +471,24 @@ description: Справочник свойств CSS с примерами ко�
 -   [border-top-width](border-top-width.md)
 -   [border-width](border-width.md)
 -   [box-shadow](box-shadow.md)
+-   [border-shape](border-shape.md)
+-   [corner-shape](corner-shape.md)
+-   [corner-top-left-shape](corner-top-left-shape.md)
+-   [corner-top-right-shape](corner-top-right-shape.md)
+-   [corner-bottom-right-shape](corner-bottom-right-shape.md)
+-   [corner-bottom-left-shape](corner-bottom-left-shape.md)
+-   [corner-top-shape](corner-top-shape.md)
+-   [corner-right-shape](corner-right-shape.md)
+-   [corner-bottom-shape](corner-bottom-shape.md)
+-   [corner-left-shape](corner-left-shape.md)
+-   [corner-start-start-shape](corner-start-start-shape.md)
+-   [corner-start-end-shape](corner-start-end-shape.md)
+-   [corner-end-start-shape](corner-end-start-shape.md)
+-   [corner-end-end-shape](corner-end-end-shape.md)
+-   [corner-block-start-shape](corner-block-start-shape.md)
+-   [corner-block-end-shape](corner-block-end-shape.md)
+-   [corner-inline-start-shape](corner-inline-start-shape.md)
+-   [corner-inline-end-shape](corner-inline-end-shape.md)
 
 </div>
 
@@ -310,6 +508,16 @@ description: Справочник свойств CSS с примерами ко�
 -   [resize](resize.md)
 -   [text-overflow](text-overflow.md)
 -   [user-select](user-select.md)
+-   [caret](caret.md)
+-   [caret-animation](caret-animation.md)
+-   [caret-shape](caret-shape.md)
+-   [field-sizing](field-sizing.md)
+-   [interactivity](interactivity.md)
+-   [interest-delay](interest-delay.md)
+-   [interest-delay-end](interest-delay-end.md)
+-   [interest-delay-start](interest-delay-start.md)
+-   [user-modify](user-modify.md)
+-   [zoom](zoom.md)
 
 </div>
 
@@ -332,6 +540,12 @@ description: Справочник свойств CSS с примерами ко�
 -   [animation-name](animation-name.md)
 -   [animation-play-state](animation-play-state.md)
 -   [animation-timing-function](animation-timing-function.md)
+-   [animation-composition](animation-composition.md)
+-   [animation-range](animation-range.md)
+-   [animation-range-end](animation-range-end.md)
+-   [animation-range-start](animation-range-start.md)
+-   [animation-timeline](animation-timeline.md)
+-   [animation-trigger](animation-trigger.md)
 
 </div>
 
@@ -342,6 +556,8 @@ description: Справочник свойств CSS с примерами ко�
 -   [transition-duration](transition-duration.md)
 -   [transition-property](transition-property.md)
 -   [transition-timing-function](transition-timing-function.md)
+-   [transition-behavior](transition-behavior.md)
+-   [interpolate-size](interpolate-size.md)
 
 </div>
 
@@ -353,6 +569,27 @@ description: Справочник свойств CSS с примерами ко�
 -   [offset-path](offset-path.md)
 -   [offset-position](offset-position.md)
 -   [offset-rotate](offset-rotate.md)
+-   [scroll-timeline](scroll-timeline.md)
+-   [scroll-timeline-axis](scroll-timeline-axis.md)
+-   [scroll-timeline-name](scroll-timeline-name.md)
+-   [view-timeline](view-timeline.md)
+-   [view-timeline-axis](view-timeline-axis.md)
+-   [view-timeline-inset](view-timeline-inset.md)
+-   [view-timeline-name](view-timeline-name.md)
+-   [timeline-scope](timeline-scope.md)
+-   [timeline-trigger](timeline-trigger.md)
+-   [timeline-trigger-activation-range](timeline-trigger-activation-range.md)
+-   [timeline-trigger-activation-range-end](timeline-trigger-activation-range-end.md)
+-   [timeline-trigger-activation-range-start](timeline-trigger-activation-range-start.md)
+-   [timeline-trigger-active-range](timeline-trigger-active-range.md)
+-   [timeline-trigger-active-range-end](timeline-trigger-active-range-end.md)
+-   [timeline-trigger-active-range-start](timeline-trigger-active-range-start.md)
+-   [timeline-trigger-name](timeline-trigger-name.md)
+-   [timeline-trigger-source](timeline-trigger-source.md)
+-   [trigger-scope](trigger-scope.md)
+-   [view-transition-class](view-transition-class.md)
+-   [view-transition-name](view-transition-name.md)
+-   [view-transition-scope](view-transition-scope.md)
 
 </div>
 
@@ -390,6 +627,27 @@ description: Справочник свойств CSS с примерами ко�
 -   [white-space](white-space.md)
 -   [word-break](word-break.md)
 -   [word-spacing](word-spacing.md)
+-   [hyphenate-character](hyphenate-character.md)
+-   [hyphenate-limit-chars](hyphenate-limit-chars.md)
+-   [hyphenate-limit-lines](hyphenate-limit-lines.md)
+-   [initial-letter](initial-letter.md)
+-   [line-clamp](line-clamp.md)
+-   [line-height-step](line-height-step.md)
+-   [ruby-align](ruby-align.md)
+-   [ruby-overhang](ruby-overhang.md)
+-   [ruby-position](ruby-position.md)
+-   [text-autospace](text-autospace.md)
+-   [text-autospace-size](text-autospace-size.md)
+-   [text-box](text-box.md)
+-   [text-box-edge](text-box-edge.md)
+-   [text-box-trim](text-box-trim.md)
+-   [text-fit](text-fit.md)
+-   [text-spacing-trim](text-spacing-trim.md)
+-   [text-wrap](text-wrap.md)
+-   [text-wrap-mode](text-wrap-mode.md)
+-   [text-wrap-style](text-wrap-style.md)
+-   [white-space-collapse](white-space-collapse.md)
+-   [wrap-inside](wrap-inside.md)
 
 </div>
 
@@ -411,6 +669,7 @@ description: Справочник свойств CSS с примерами ко�
 -   [text-rendering](text-rendering.md)
 -   [text-shadow](text-shadow.md)
 -   [text-underline-position](text-underline-position.md)
+-   [text-decoration-inset](text-decoration-inset.md)
 -   [text-transform](text-transform.md)
 -   [white-space](white-space.md)
 -   [word-spacing](word-spacing.md)
@@ -448,6 +707,13 @@ description: Справочник свойств CSS с примерами ко�
 -   [font-variation-settings](font-variation-settings.md)
 -   [font-weight](font-weight.md)
 -   [line-height](line-height.md)
+-   [font-smooth](font-smooth.md)
+-   [font-synthesis-position](font-synthesis-position.md)
+-   [font-synthesis-small-caps](font-synthesis-small-caps.md)
+-   [font-synthesis-style](font-synthesis-style.md)
+-   [font-synthesis-weight](font-synthesis-weight.md)
+-   [font-variant-emoji](font-variant-emoji.md)
+-   [font-width](font-width.md)
 
 </div>
 
@@ -458,6 +724,8 @@ description: Справочник свойств CSS с примерами ко�
 -   [color-scheme](color-scheme.md)
 -   [opacity](opacity.md)
 -   [print-color-adjust](print-color-adjust.md)
+-   [dynamic-range-limit](dynamic-range-limit.md)
+-   [forced-color-adjust](forced-color-adjust.md)
 
 </div>
 
@@ -482,6 +750,9 @@ description: Справочник свойств CSS с примерами ко�
 -   [image-resolution](image-resolution.md)
 -   [object-fit](object-fit.md)
 -   [object-position](object-position.md)
+-   [object-view-box](object-view-box.md)
+-   [frame-sizing](frame-sizing.md)
+-   [link-parameters](link-parameters.md)
 
 </div>
 
@@ -531,6 +802,61 @@ description: Справочник свойств CSS с примерами ко�
 
 </div>
 
+## SVG
+
+<div class="col3" markdown="1">
+
+-   [alignment-baseline](alignment-baseline.md)
+-   [baseline-shift](baseline-shift.md)
+-   [baseline-source](baseline-source.md)
+-   [clip-rule](clip-rule.md)
+-   [color-interpolation](color-interpolation.md)
+-   [color-interpolation-filters](color-interpolation-filters.md)
+-   [cx](cx.md)
+-   [cy](cy.md)
+-   [d](d.md)
+-   [dominant-baseline](dominant-baseline.md)
+-   [fill](fill.md)
+-   [fill-opacity](fill-opacity.md)
+-   [fill-rule](fill-rule.md)
+-   [flood-color](flood-color.md)
+-   [flood-opacity](flood-opacity.md)
+-   [lighting-color](lighting-color.md)
+-   [marker-end](marker-end.md)
+-   [marker-mid](marker-mid.md)
+-   [marker-start](marker-start.md)
+-   [path-length](path-length.md)
+-   [r](r.md)
+-   [rx](rx.md)
+-   [ry](ry.md)
+-   [shape-rendering](shape-rendering.md)
+-   [stop-color](stop-color.md)
+-   [stop-opacity](stop-opacity.md)
+-   [stroke](stroke.md)
+-   [stroke-dasharray](stroke-dasharray.md)
+-   [stroke-dashoffset](stroke-dashoffset.md)
+-   [stroke-linecap](stroke-linecap.md)
+-   [stroke-linejoin](stroke-linejoin.md)
+-   [stroke-miterlimit](stroke-miterlimit.md)
+-   [stroke-opacity](stroke-opacity.md)
+-   [stroke-width](stroke-width.md)
+-   [text-anchor](text-anchor.md)
+-   [vector-effect](vector-effect.md)
+-   [x](x.md)
+-   [y](y.md)
+
+</div>
+
+## Математическая вёрстка
+
+<div class="col3" markdown="1">
+
+-   [math-depth](math-depth.md)
+-   [math-shift](math-shift.md)
+-   [math-style](math-style.md)
+
+</div>
+
 ## Списки, счетчики, генерируемый контент
 
 <div class="col3" markdown="1">
@@ -548,6 +874,7 @@ description: Справочник свойств CSS с примерами ко�
 
 -   [content](content.md)
 -   [quotes](quotes.md)
+-   [speak-as](speak-as.md)
 
 </div>
 
@@ -565,6 +892,39 @@ description: Справочник свойств CSS с примерами ко�
 -   [column-span](column-span.md)
 -   [column-width](column-width.md)
 -   [columns](columns.md)
+-   [column-height](column-height.md)
+-   [column-wrap](column-wrap.md)
+-   [column-rule-break](column-rule-break.md)
+-   [column-rule-inset](column-rule-inset.md)
+-   [column-rule-inset-cap](column-rule-inset-cap.md)
+-   [column-rule-inset-cap-end](column-rule-inset-cap-end.md)
+-   [column-rule-inset-cap-start](column-rule-inset-cap-start.md)
+-   [column-rule-inset-junction](column-rule-inset-junction.md)
+-   [column-rule-inset-junction-end](column-rule-inset-junction-end.md)
+-   [column-rule-inset-junction-start](column-rule-inset-junction-start.md)
+-   [column-rule-visibility-items](column-rule-visibility-items.md)
+-   [row-rule](row-rule.md)
+-   [row-rule-break](row-rule-break.md)
+-   [row-rule-color](row-rule-color.md)
+-   [row-rule-inset](row-rule-inset.md)
+-   [row-rule-inset-cap](row-rule-inset-cap.md)
+-   [row-rule-inset-cap-end](row-rule-inset-cap-end.md)
+-   [row-rule-inset-cap-start](row-rule-inset-cap-start.md)
+-   [row-rule-inset-junction](row-rule-inset-junction.md)
+-   [row-rule-inset-junction-end](row-rule-inset-junction-end.md)
+-   [row-rule-inset-junction-start](row-rule-inset-junction-start.md)
+-   [row-rule-style](row-rule-style.md)
+-   [row-rule-visibility-items](row-rule-visibility-items.md)
+-   [row-rule-width](row-rule-width.md)
+-   [rule](rule.md)
+-   [rule-break](rule-break.md)
+-   [rule-color](rule-color.md)
+-   [rule-inset-cap](rule-inset-cap.md)
+-   [rule-inset-junction](rule-inset-junction.md)
+-   [rule-overlap](rule-overlap.md)
+-   [rule-style](rule-style.md)
+-   [rule-visibility-items](rule-visibility-items.md)
+-   [rule-width](rule-width.md)
 
 </div>
 
@@ -652,6 +1012,9 @@ description: Справочник свойств CSS с примерами ко�
 -   [pointer-events](pointer-events.md)
 -   [touch-action](touch-action.md)
 -   [scroll-behavior](scroll-behavior.md)
+-   [scroll-initial-target](scroll-initial-target.md)
+-   [scroll-marker-group](scroll-marker-group.md)
+-   [scroll-target-group](scroll-target-group.md)
 
 </div>
 
