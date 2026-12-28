@@ -28,6 +28,7 @@ description: Тег header (от англ. header - заголовок) зада
     - [hgroup](hgroup.md)
     - [main](main.md)
     - [nav](nav.md)
+    - [search](search.md)
     - [section](section.md)
 
     </div>

@@ -29,6 +29,7 @@ description: Тег legend (от англ. legend - легенда, надпис
     - [output](output.md)
     - [progress](progress.md)
     - [select](select.md)
+    - [selectedcontent](selectedcontent.md)
     - [textarea](textarea.md)
 
     </div>

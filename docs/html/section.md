@@ -30,6 +30,7 @@ description: Тег section (от англ. section — раздел) задаё
     - [hgroup](hgroup.md)
     - [main](main.md)
     - [nav](nav.md)
+    - [search](search.md)
     - **section**
 
     </div>

@@ -29,6 +29,8 @@ color: black;
 
     - [details](details.md)
     - **dialog**
+    - [geolocation](geolocation.md)
+    - [menu](menu.md)
     - [summary](summary.md)
 
     </div>

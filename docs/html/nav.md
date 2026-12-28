@@ -30,6 +30,7 @@ description: Тег nav (от англ. navigation — навигация) за�
     - [hgroup](hgroup.md)
     - [main](main.md)
     - **nav**
+    - [search](search.md)
     - [section](section.md)
 
     </div>

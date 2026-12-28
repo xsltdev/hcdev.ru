@@ -28,6 +28,7 @@ description: Тег footer (от англ. footer - нижний колонти�
     - [hgroup](hgroup.md)
     - [main](main.md)
     - [nav](nav.md)
+    - [search](search.md)
     - [section](section.md)
 
     </div>

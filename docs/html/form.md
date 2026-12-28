@@ -43,6 +43,7 @@ http://www.htmlbook.ru/handler.php?nick=%C2%E0%ED%FF+%D8%E0%EF%EE%F7%EA%E8%ED&pa
     - [output](output.md)
     - [progress](progress.md)
     - [select](select.md)
+    - [selectedcontent](selectedcontent.md)
     - [textarea](textarea.md)
 
     </div>

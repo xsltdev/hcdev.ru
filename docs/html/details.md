@@ -18,6 +18,8 @@ description: Тег details (от англ. details - детали) исполь
 
     - **details**
     - [dialog](dialog.md)
+    - [geolocation](geolocation.md)
+    - [menu](menu.md)
     - [summary](summary.md)
 
     </div>

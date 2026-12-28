@@ -31,6 +31,7 @@ description: Тег label (от англ. label - метка, ярлык) уст
     - [output](output.md)
     - [progress](progress.md)
     - [select](select.md)
+    - [selectedcontent](selectedcontent.md)
     - [textarea](textarea.md)
 
     </div>

@@ -29,6 +29,7 @@ description: Тег select (от англ. select — выбрать) позво
     - [output](output.md)
     - [progress](progress.md)
     - **select**
+    - [selectedcontent](selectedcontent.md)
     - [textarea](textarea.md)
 
     </div>

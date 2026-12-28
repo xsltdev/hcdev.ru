@@ -47,6 +47,7 @@ description: Справочник по тегам HTML с примерами к�
 - [hgroup](hgroup.md)
 - [main](main.md)
 - [nav](nav.md)
+- [search](search.md)
 - [section](section.md)
 
 </div>
@@ -174,6 +175,7 @@ description: Справочник по тегам HTML с примерами к�
 - [output](output.md)
 - [progress](progress.md)
 - [select](select.md)
+- [selectedcontent](selectedcontent.md)
 - [textarea](textarea.md)
 
 </div>
@@ -184,7 +186,8 @@ description: Справочник по тегам HTML с примерами к�
 
 - [details](details.md)
 - [dialog](dialog.md)
-- `menu`
+- [geolocation](geolocation.md)
+- [menu](menu.md)
 - [summary](summary.md)
 
 </div>
@@ -198,39 +201,49 @@ description: Справочник по тегам HTML с примерами к�
 
 </div>
 
+## SVG и MathML
+
+<div class="col4" markdown="1">
+
+- [math](math.md)
+- [svg](svg.md)
+
+</div>
+
 ## Устаревшие элементы
 
 <div class="col4" markdown="1">
 
-- `acronym`
+- [acronym](acronym.md)
 - `applet`
 - `basefont`
 - `bgsound`
-- `big`
+- [big](big.md)
 - `blink`
-- `center`
+- [center](center.md)
 - `command`
-- `content`
-- `dir`
+- [content](content.md)
+- [dir](dir.md)
 - `element`
-- `font`
-- `frame`
-- `frameset`
-- `image`
+- [fencedframe](fencedframe.md)
+- [font](font.md)
+- [frame](frame.md)
+- [frameset](frameset.md)
+- [image](image.md)
 - `isindex`
 - `keygen`
 - `listing`
-- `marquee`
-- `menuitem`
+- [marquee](marquee.md)
+- [menuitem](menuitem.md)
 - `multicol`
 - `nextid`
-- `nobr`
-- `noembed`
-- `noframes`
-- `plaintext`
-- `shadow`
+- [nobr](nobr.md)
+- [noembed](noembed.md)
+- [noframes](noframes.md)
+- [plaintext](plaintext.md)
+- [shadow](shadow.md)
 - `spacer`
-- `strike`
+- [strike](strike.md)
 - [tt](tt.md)
 - [xmp](xmp.md)
 

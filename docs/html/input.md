@@ -31,6 +31,7 @@ description: Тег input (от англ. input - ввод) является о�
     - [output](output.md)
     - [progress](progress.md)
     - [select](select.md)
+    - [selectedcontent](selectedcontent.md)
     - [textarea](textarea.md)
 
     </div>

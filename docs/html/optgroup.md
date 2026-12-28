@@ -29,6 +29,7 @@ description: Тег optgroup (от англ. option group — группа па�
     - [output](output.md)
     - [progress](progress.md)
     - [select](select.md)
+    - [selectedcontent](selectedcontent.md)
     - [textarea](textarea.md)
 
     </div>

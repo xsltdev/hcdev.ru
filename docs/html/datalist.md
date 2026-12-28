@@ -27,6 +27,7 @@ description: Тег datalist (от англ. list of data - список дан�
     - [output](output.md)
     - [progress](progress.md)
     - [select](select.md)
+    - [selectedcontent](selectedcontent.md)
     - [textarea](textarea.md)
 
     </div>

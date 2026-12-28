@@ -37,6 +37,7 @@ description: Тег address (от англ. address - адрес) предназ
     - [hgroup](hgroup.md)
     - [main](main.md)
     - [nav](nav.md)
+    - [search](search.md)
     - [section](section.md)
 
     </div>

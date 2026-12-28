@@ -31,6 +31,7 @@ description: Тег textarea (от англ. text area — область тек
     - [output](output.md)
     - [progress](progress.md)
     - [select](select.md)
+    - [selectedcontent](selectedcontent.md)
     - **textarea**
 
     </div>
