@@ -31,6 +31,7 @@ description: Тег fieldset (от англ. field set - набор полей) 
     - [output](output.md)
     - [progress](progress.md)
     - [select](select.md)
+    - [selectedcontent](selectedcontent.md)
     - [textarea](textarea.md)
 
     </div>

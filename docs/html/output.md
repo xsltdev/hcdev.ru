@@ -27,6 +27,7 @@ description: Тег output (от англ. output — вывод) определ
     - **output**
     - [progress](progress.md)
     - [select](select.md)
+    - [selectedcontent](selectedcontent.md)
     - [textarea](textarea.md)
 
     </div>

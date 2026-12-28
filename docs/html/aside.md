@@ -30,6 +30,7 @@ description: Тег aside (от англ. aside - в стороне) опред�
     - [hgroup](hgroup.md)
     - [main](main.md)
     - [nav](nav.md)
+    - [search](search.md)
     - [section](section.md)
 
     </div>

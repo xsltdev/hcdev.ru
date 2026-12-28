@@ -31,6 +31,7 @@ description: Тег textarea (от англ. text area — область тек
     - [output](output.md)
     - [progress](progress.md)
     - [select](select.md)
+    - [selectedcontent](selectedcontent.md)
     - **textarea**
 
     </div>
@@ -47,9 +48,17 @@ description: Тег textarea (от англ. text area — область тек
 
 ## Атрибуты
 
+[`autocapitalize`](#autocapitalize)
+
+: Управляет автоматической капитализацией вводимого текста.
+
 [`autocomplete`](#autocomplete)
 
 : Включает или отключает автозаполнение.
+
+[`autocorrect`](#autocorrect)
+
+: Включает или отключает автоматическое исправление текста.
 
 [`autofocus`](#autofocus)
 
@@ -99,11 +108,19 @@ description: Тег textarea (от англ. text area — область тек
 
 : Высота поля в строках текста.
 
+[`spellcheck`](#spellcheck)
+
+: Указывает, нужно ли проверять орфографию текста в поле.
+
 [`wrap`](#wrap)
 
 : Параметры переноса строк.
 
 Также для этого элемента доступны [универсальные атрибуты](uni-attr.md).
+
+### autocapitalize
+
+Атрибут `autocapitalize` управляет автоматической капитализацией вводимого текста. Допустимые значения: `off`, `none`, `on`, `sentences`, `words` и `characters`.
 
 ### autocomplete
 
@@ -130,6 +147,10 @@ description: Тег textarea (от англ. text area — область тек
 **Значение по умолчанию**
 
 Зависит от настроек браузера.
+
+### autocorrect
+
+Атрибут `autocorrect` включает или отключает автоматическое исправление текста во время редактирования. Допустимые значения: `on` и `off`.
 
 ### autofocus
 
@@ -352,6 +373,10 @@ description: Тег textarea (от англ. text area — область тек
 В HTML4 зависит от настроек браузера и операционной системы.
 
 В HTML5 — `2`.
+
+### spellcheck
+
+Атрибут `spellcheck` указывает, нужно ли проверять орфографию текста в поле. Допустимые значения: `true` и `false`.
 
 ### wrap
 

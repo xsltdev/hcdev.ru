@@ -28,6 +28,7 @@ description: Тег article (от англ. article - статья) задаёт
     - [hgroup](hgroup.md)
     - [main](main.md)
     - [nav](nav.md)
+    - [search](search.md)
     - [section](section.md)
 
     </div>

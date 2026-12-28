@@ -38,6 +38,7 @@ description: Тег hgroup представляет заголовок разд�
     - **hgroup**
     - [main](main.md)
     - [nav](nav.md)
+    - [search](search.md)
     - [section](section.md)
 
     </div>

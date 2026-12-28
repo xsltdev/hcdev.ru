@@ -31,6 +31,7 @@ description: Тег progress (от англ. progress — прогрес) исп
     - [output](output.md)
     - **progress**
     - [select](select.md)
+    - [selectedcontent](selectedcontent.md)
     - [textarea](textarea.md)
 
     </div>

@@ -18,6 +18,8 @@ description: Тег summary (от англ. summary — резюме, сводк
 
     - [details](details.md)
     - [dialog](dialog.md)
+    - [geolocation](geolocation.md)
+    - [menu](menu.md)
     - **summary**
 
     </div>

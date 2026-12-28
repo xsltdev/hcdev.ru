@@ -27,6 +27,7 @@ description: Тег datalist (от англ. list of data - список дан�
     - [output](output.md)
     - [progress](progress.md)
     - [select](select.md)
+    - [selectedcontent](selectedcontent.md)
     - [textarea](textarea.md)
 
     </div>
@@ -51,7 +52,7 @@ description: Тег datalist (от англ. list of data - список дан�
 
 ## Атрибуты
 
-Список, создаваемый элементом `<datalist>`, связывается с текстовым полем посредством атрибута `id`. Его значение должно совпадать со значением атрибута `list` элемента [`<input>`](input.md).
+У элемента `<datalist>` нет собственных атрибутов, кроме [универсальных](uni-attr.md). Список связывается с текстовым полем через глобальный атрибут `id`: его значение должно совпадать со значением атрибута `list` элемента [`<input>`](input.md).
 
 ## Спецификации
 

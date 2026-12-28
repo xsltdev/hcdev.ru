@@ -29,6 +29,7 @@ description: Тег option (от англ. option — пункт, парамет
     - [output](output.md)
     - [progress](progress.md)
     - [select](select.md)
+    - [selectedcontent](selectedcontent.md)
     - [textarea](textarea.md)
 
     </div>

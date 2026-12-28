@@ -29,6 +29,7 @@ description: Тег select (от англ. select — выбрать) позво
     - [output](output.md)
     - [progress](progress.md)
     - **select**
+    - [selectedcontent](selectedcontent.md)
     - [textarea](textarea.md)
 
     </div>
@@ -45,6 +46,10 @@ description: Тег select (от англ. select — выбрать) позво
 Закрывающий тег обязателен.
 
 ## Атрибуты
+
+[`autocomplete`](#autocomplete)
+
+: Включает или отключает автозаполнение списка.
 
 [`autofocus`](#autofocus)
 
@@ -75,6 +80,10 @@ description: Тег select (от англ. select — выбрать) позво
 : Количество отображаемых строк списка.
 
 Также для этого элемента доступны [универсальные атрибуты](uni-attr.md).
+
+### autocomplete
+
+Атрибут `autocomplete` подсказывает браузеру, можно ли автоматически подставлять ранее выбранное значение списка. Допустимы значения `on` и `off`, а также маркеры автозаполнения.
 
 ### autofocus
 

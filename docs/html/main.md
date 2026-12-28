@@ -32,6 +32,7 @@ description: Тег main (от англ. main - основной) предназ
     - [hgroup](hgroup.md)
     - **main**
     - [nav](nav.md)
+    - [search](search.md)
     - [section](section.md)
 
     </div>
