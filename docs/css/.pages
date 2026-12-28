@@ -9,6 +9,14 @@ nav:
         - document.md
         - font-face.md
         - font-feature-values.md
+        - color-profile.md
+        - custom-media.md
+        - function-at-rule.md
+        - layer.md
+        - position-try-at-rule.md
+        - property.md
+        - starting-style.md
+        - view-transition-at-rule.md
         - keyframes.md
         - import.md
         - media.md
@@ -70,6 +78,34 @@ nav:
         - valid.md
         - visited.md
         - where.md
+        - active-view-transition-type.md
+        - active-view-transition.md
+        - buffering.md
+        - has-slotted.md
+        - heading-function.md
+        - heading.md
+        - host-context.md
+        - host-function.md
+        - host.md
+        - interest-source.md
+        - interest-target.md
+        - local-link.md
+        - modal.md
+        - muted.md
+        - open.md
+        - paused.md
+        - picture-in-picture.md
+        - playing.md
+        - popover-open.md
+        - seeking.md
+        - stalled.md
+        - state.md
+        - target-after.md
+        - target-before.md
+        - target-current.md
+        - user-valid.md
+        - volume-locked.md
+        - xr-overlay.md
     - "::-элементы":
         - after.md
         - backdrop.md
@@ -80,6 +116,27 @@ nav:
         - marker.md
         - placeholder.md
         - selection.md
+        - checkmark.md
+        - column.md
+        - details-content.md
+        - file-selector-button.md
+        - grammar-error.md
+        - highlight.md
+        - part.md
+        - picker-icon.md
+        - picker.md
+        - scroll-button.md
+        - scroll-marker-group-pseudo-element.md
+        - scroll-marker.md
+        - search-text.md
+        - slotted.md
+        - spelling-error.md
+        - target-text.md
+        - view-transition-group.md
+        - view-transition-image-pair.md
+        - view-transition-new.md
+        - view-transition-old.md
+        - view-transition.md
     - "функции()":
         - attr.md
         - calc.md
@@ -100,6 +157,98 @@ nav:
         - repeating-radial-gradient.md
         - url.md
         - var.md
+        - abs.md
+        - acos.md
+        - alpha.md
+        - anchor-size.md
+        - anchor.md
+        - asin.md
+        - atan.md
+        - atan2.md
+        - blur.md
+        - brightness.md
+        - calc-size.md
+        - color-function.md
+        - color-mix.md
+        - contrast-color.md
+        - contrast.md
+        - cos.md
+        - counter.md
+        - counters.md
+        - cubic-bezier.md
+        - device-cmyk.md
+        - drop-shadow.md
+        - dynamic-range-limit-mix.md
+        - env.md
+        - exp.md
+        - fit-content.md
+        - grayscale.md
+        - hsl.md
+        - hue-rotate.md
+        - hwb.md
+        - hypot.md
+        - if.md
+        - image-set.md
+        - inset-function.md
+        - invert.md
+        - lab.md
+        - lch.md
+        - light-dark.md
+        - linear.md
+        - log.md
+        - matrix.md
+        - matrix3d.md
+        - minmax.md
+        - mod.md
+        - oklab.md
+        - oklch.md
+        - opacity-function.md
+        - paint.md
+        - param.md
+        - path.md
+        - perspective-function.md
+        - pow.md
+        - progress.md
+        - random-item.md
+        - random.md
+        - ray.md
+        - rect.md
+        - rem.md
+        - repeat.md
+        - rgb.md
+        - rotate-function.md
+        - rotate3d.md
+        - rotatex.md
+        - rotatey.md
+        - rotatez.md
+        - round.md
+        - saturate.md
+        - scale-function.md
+        - scale3d.md
+        - scalex.md
+        - scaley.md
+        - scalez.md
+        - sepia.md
+        - shape.md
+        - sibling-count.md
+        - sibling-index.md
+        - sign.md
+        - sin.md
+        - skew.md
+        - skewx.md
+        - skewy.md
+        - sqrt.md
+        - steps.md
+        - superellipse.md
+        - symbols.md
+        - tan.md
+        - translate-function.md
+        - translate3d.md
+        - translatex.md
+        - translatey.md
+        - translatez.md
+        - type.md
+        - xywh.md
     - accent-color.md
     - "align-*":
         - ... | align-*.md
@@ -217,7 +366,6 @@ nav:
     - "place-*":
         - ... | place-*.md
     - pointer-events.md
-    - position.md
     - print-color-adjust.md
     - quotes.md
     - resize.md
@@ -256,4 +404,40 @@ nav:
     - word-spacing.md
     - writing-mode.md
     - z-index.md
+    - "anchor-*":
+        - ... | anchor-*.md
+    - "caret-*":
+        - caret.md
+        - ... | caret-*.md
+    - "corner-*":
+        - ... | corner-*.md
+    - "fill-*":
+        - fill.md
+        - ... | fill-*.md
+    - "interest-*":
+        - ... | interest-*.md
+    - "marker-*":
+        - ... | marker-*.md
+    - "math-*":
+        - ... | math-*.md
+    - "position-*":
+        - position.md
+        - ... | position-*.md
+    - "reading-*":
+        - ... | reading-*.md
+    - "row-rule-*":
+        - row-rule.md
+        - ... | row-rule-*.md
+    - "ruby-*":
+        - ... | ruby-*.md
+    - "rule-*":
+        - rule.md
+        - ... | rule-*.md
+    - "stroke-*":
+        - stroke.md
+        - ... | stroke-*.md
+    - "timeline-*":
+        - ... | timeline-*.md
+    - "view-*":
+        - ... | view-*.md
     - ...
