@@ -98,7 +98,7 @@ transform: rotate(asin(e / 3));
 -   Функция [`asin()`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/asin) <sup><small>MDN</small></sup>
 -   [`sin()`](sin.md)
 -   [`cos()`](cos.md)
--   `tan()`
+-   [`tan()`](tan.md)
 -   [`acos()`](acos.md)
 -   [`atan()`](atan.md)
 -   [`atan2()`](atan2.md)

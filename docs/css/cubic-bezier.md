@@ -92,7 +92,7 @@ cubic-bezier(0, 0, 1, 1);
 
 -   Функция [`cubic-bezier()`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/easing-function/cubic-bezier) <sup><small>MDN</small></sup>
 -   [`linear()`](linear.md)
--   `steps()`
+-   [`steps()`](steps.md)
 -   [`rgb()`](rgb.md)
 -   [`animation-timing-function`](animation-timing-function.md)
 -   [`transition-timing-function`](transition-timing-function.md)

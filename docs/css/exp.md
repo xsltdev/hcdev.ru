@@ -95,6 +95,6 @@ width: calc(100px * exp(1)); /* 100px * 2.718281828459045 = 271.8px */
 
 -   Функция [`exp()`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/exp) <sup><small>MDN</small></sup>
 -   [`pow()`](pow.md)
--   `sqrt()`
+-   [`sqrt()`](sqrt.md)
 -   [`hypot()`](hypot.md)
 -   [`log()`](log.md)

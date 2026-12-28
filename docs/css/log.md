@@ -78,6 +78,6 @@ width: calc(100px * log(625, 5)); /* 400px */
 
 -   Функция [`log()`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/log) <sup><small>MDN</small></sup>
 -   [`pow()`](pow.md)
--   `sqrt()`
+-   [`sqrt()`](sqrt.md)
 -   [`hypot()`](hypot.md)
 -   [`exp()`](exp.md)

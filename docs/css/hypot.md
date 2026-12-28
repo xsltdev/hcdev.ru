@@ -106,6 +106,6 @@ width: hypot(3px, 4px, 5px); /* 7.0710678118654755px */
 
 -   Функция [`hypot()`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/hypot) <sup><small>MDN</small></sup>
 -   [`pow()`](pow.md)
--   `sqrt()`
+-   [`sqrt()`](sqrt.md)
 -   [`log()`](log.md)
 -   [`exp()`](exp.md)

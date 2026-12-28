@@ -98,7 +98,7 @@ transform: rotate(acos(e / 3));
 -   Функция [`acos()`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/acos) <sup><small>MDN</small></sup>
 -   [`sin()`](sin.md)
 -   [`cos()`](cos.md)
--   `tan()`
+-   [`tan()`](tan.md)
 -   [`asin()`](asin.md)
 -   [`atan()`](atan.md)
 -   [`atan2()`](atan2.md)

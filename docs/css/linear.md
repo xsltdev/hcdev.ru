@@ -74,6 +74,6 @@ linear(0, 0.5 25% 75%, 1);
 
 -   Функция [`linear()`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/easing-function/linear) <sup><small>MDN</small></sup>
 -   [`cubic-bezier()`](cubic-bezier.md)
--   `steps()`
+-   [`steps()`](steps.md)
 -   [`animation-timing-function`](animation-timing-function.md)
 -   [`transition-timing-function`](transition-timing-function.md)

@@ -99,7 +99,7 @@ width: calc(100px * cos(e / 2));
 
 -   Функция [`cos()`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/cos) <sup><small>MDN</small></sup>
 -   [`sin()`](sin.md)
--   `tan()`
+-   [`tan()`](tan.md)
 -   [`asin()`](asin.md)
 -   [`acos()`](acos.md)
 -   [`atan()`](atan.md)

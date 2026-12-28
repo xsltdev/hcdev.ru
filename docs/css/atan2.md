@@ -104,7 +104,7 @@ transform: rotate(atan2(e, 30));
 -   Функция [`atan2()`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/atan2) <sup><small>MDN</small></sup>
 -   [`sin()`](sin.md)
 -   [`cos()`](cos.md)
--   `tan()`
+-   [`tan()`](tan.md)
 -   [`asin()`](asin.md)
 -   [`acos()`](acos.md)
 -   [`atan()`](atan.md)
